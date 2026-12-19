@@ -1,0 +1,1 @@
+secrets = {'BOT_API_TOKEN': '9248021406:AAEdVVQEbQqkSLPrRrh7M3F-AsaBxFxiRd8'}
